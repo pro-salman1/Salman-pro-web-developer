@@ -1,0 +1,60 @@
+.heading{
+     /* margin: 0 auto;  */
+} 
+
+.heading{
+    text-align: center;
+    margin-top: 25px;
+    color: brown;
+}
+
+/* #content{
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid purple;
+    border-radius: 10px;
+    
+} */
+
+.heading2{
+    font-size: 30px;
+    font-weight:700px;
+    color: rgb(228, 101, 149);
+
+}
+ 
+.article{
+    border: 10px solid red;
+    /* margin: 20px; */
+     width: 50%; 
+     padding: 20px;
+     text-align: center;
+     box-shadow: 20px 20px 120px ;
+
+    
+
+
+}
+.header{
+    margin: 0 auto;
+}
+.header{
+    display: flex;
+    height: 900px;
+    /* width: 70%; */
+    /* background-color: chartreuse; */
+    background-image: url(sun.jpg);
+   background-size:cover;
+   background-repeat: no-repeat;
+   background-position: top center;
+}
+.header h3{
+    font-size: 30px;
+    color:ghostwhite
+
+}
+.header p{
+    color: antiquewhite;
+    font-size: 20px;
+    text-align: left;
+}
